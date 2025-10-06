@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Study Dashboard</h1>
+
+        <div class="add-task">
+            <input type="text" id="subject" placeholder="Subject Name">
+            <input type="text" id="task" placeholder="Task/Topic">
+            <input type="time" id="time">
+            <select id="priority">
+                <option value="Low">Low Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="High">High Priority</option>
+            </select>
+            <select id="day">
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+            </select>
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <h2>Weekly Tasks</h2>
+        <div class="week-tabs">
+            <button class="day-tab" data-day="Monday">Mon</button>
+            <button class="day-tab" data-day="Tuesday">Tue</button>
+            <button class="day-tab" data-day="Wednesday">Wed</button>
+            <button class="day-tab" data-day="Thursday">Thu</button>
+            <button class="day-tab" data-day="Friday">Fri</button>
+            <button class="day-tab" data-day="Saturday">Sat</button>
+            <button class="day-tab" data-day="Sunday">Sun</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <div class="progress-container">
+            <h3>Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill">0%</div>
+            </div>
+        </div>
+
+        <div class="analytics">
+            <h3>Analytics</h3>
+            <p id="analyticsText">Completed: 0 | Pending: 0</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

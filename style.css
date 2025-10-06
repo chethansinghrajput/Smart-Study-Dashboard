@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #808080;
+    display: flex;
+    justify-content: center;
+    padding: 3px 0;
+}
+
+.container {
+    background: #f0e68c;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 500px;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #008080;
+}
+
+.add-task {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-task input, .add-task button, .add-task select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #1e1e1e;
+}
+
+.add-task button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.add-task button:hover {
+    background-color: #45a049;
+}
+
+.week-tabs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.day-tab {
+    flex: 1;
+    margin: 0 2px;
+    padding: 5px 0;
+    cursor: pointer;
+    border: none;
+    background: #eee;
+    border-radius: 5px;
+}
+
+.day-tab.active {
+    background: #4CAF50;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    min-height: 50px;
+}
+
+li {
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+    cursor: grab;
+}
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+li button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+li button:hover {
+    background: darkred;
+}
+
+/* Priority colors */
+li.Low { border-left: 5px solid green; }
+li.Medium { border-left: 5px solid orange; }
+li.High { border-left: 5px solid red; }
+
+/* Progress bar */
+.progress-container {
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    background-color: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 25px;
+    width: 0;
+    background-color: #4CAF50;
+    text-align: center;
+    line-height: 25px;
+    color: white;
+    border-radius: 5px;
+    transition: width 0.3s;
+}
+
+/* Analytics */
+.analytics {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 16px;
+    color: #555;
+}
